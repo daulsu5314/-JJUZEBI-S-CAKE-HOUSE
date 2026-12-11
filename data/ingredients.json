@@ -1,0 +1,62 @@
+{
+ "required": [
+  "flour",
+  "egg",
+  "sugar"
+ ],
+ "items": [
+  {
+   "id": "flour",
+   "name": "밀가루",
+   "src": "assets/ingredients/flour.svg"
+  },
+  {
+   "id": "egg",
+   "name": "계란",
+   "src": "assets/ingredients/egg.svg"
+  },
+  {
+   "id": "sugar",
+   "name": "설탕",
+   "src": "assets/ingredients/sugar.svg"
+  },
+  {
+   "id": "milk",
+   "name": "우유",
+   "src": "assets/ingredients/milk.svg"
+  },
+  {
+   "id": "butter",
+   "name": "버터",
+   "src": "assets/ingredients/butter.svg"
+  },
+  {
+   "id": "chocolate",
+   "name": "초콜릿",
+   "src": "assets/ingredients/chocolate.svg",
+   "flavor": "choco",
+   "color": "#8A5A42"
+  },
+  {
+   "id": "strawberry",
+   "name": "딸기",
+   "src": "assets/ingredients/strawberry.svg",
+   "flavor": "strawberry",
+   "color": "#F3A9B9"
+  },
+  {
+   "id": "matcha",
+   "name": "말차",
+   "src": "assets/ingredients/matcha.svg",
+   "flavor": "matcha",
+   "color": "#B2D08E"
+  },
+  {
+   "id": "blueberry",
+   "name": "블루베리",
+   "src": "assets/ingredients/blueberry.svg",
+   "flavor": "blueberry",
+   "color": "#A9AEE6"
+  }
+ ]
+}

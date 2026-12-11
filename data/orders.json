@@ -1,0 +1,80 @@
+{
+ "_help": "주문 패턴. {flavor} {cream} {fruit} {n} {deco} {tiers} {text} {drip} {shape} 자리에 무작위 값이 들어갑니다.",
+ "patterns": [
+  {
+   "text": "{flavor} 시트에 {cream}을 발라줘.",
+   "conds": [
+    "flavor",
+    "cream"
+   ]
+  },
+  {
+   "text": "{flavor} 케이크에 {fruit}를 {n}개 올려줘.",
+   "conds": [
+    "flavor",
+    "fruitCount"
+   ]
+  },
+  {
+   "text": "별 모양 장식과 파란색 리본을 달아줘.",
+   "conds": [
+    "item:star",
+    "item:ribbon"
+   ]
+  },
+  {
+   "text": "쮸제비 얼굴 모양 케이크를 만들어줘.",
+   "conds": [
+    "shape:face"
+   ]
+  },
+  {
+   "text": "{tiers}단 케이크에 초를 {n}개 꽂아줘.",
+   "conds": [
+    "tiers",
+    "candles"
+   ]
+  },
+  {
+   "text": "{shape} 케이크에 \"{text}\" 레터링을 써줘.",
+   "conds": [
+    "shape",
+    "text"
+   ]
+  },
+  {
+   "text": "{cream} 위에 {drip}을 뿌려줘.",
+   "conds": [
+    "cream",
+    "drip"
+   ]
+  },
+  {
+   "text": "쮸제비 장식이랑 {deco} 장식을 올려줘.",
+   "conds": [
+    "tag:jjuzebi",
+    "deco"
+   ]
+  }
+ ],
+ "fruits": [
+  "strawberry",
+  "blueberry",
+  "cherry",
+  "kiwi",
+  "raspberry"
+ ],
+ "decos": [
+  "heart",
+  "star",
+  "flower",
+  "crown",
+  "butterfly",
+  "cloud"
+ ],
+ "texts": [
+  "HAPPY JJUZEBI DAY",
+  "12.12",
+  "쮸제비 생일 축하해"
+ ]
+}

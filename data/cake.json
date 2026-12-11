@@ -1,0 +1,343 @@
+{
+ "shapes": [
+  {
+   "id": "round",
+   "name": "원형"
+  },
+  {
+   "id": "heart",
+   "name": "하트형"
+  },
+  {
+   "id": "square",
+   "name": "사각형"
+  },
+  {
+   "id": "star",
+   "name": "별 모양"
+  },
+  {
+   "id": "face",
+   "name": "쮸제비 얼굴형"
+  }
+ ],
+ "tiers": [
+  {
+   "id": 1,
+   "name": "1단"
+  },
+  {
+   "id": 2,
+   "name": "2단"
+  },
+  {
+   "id": 3,
+   "name": "3단"
+  }
+ ],
+ "sizes": [
+  {
+   "id": "s",
+   "name": "작게",
+   "scale": 0.8
+  },
+  {
+   "id": "m",
+   "name": "보통",
+   "scale": 1
+  },
+  {
+   "id": "l",
+   "name": "크게",
+   "scale": 1.14
+  }
+ ],
+ "flavors": [
+  {
+   "id": "vanilla",
+   "name": "바닐라",
+   "color": "#F6DFA0"
+  },
+  {
+   "id": "choco",
+   "name": "초콜릿",
+   "color": "#8A5A42"
+  },
+  {
+   "id": "strawberry",
+   "name": "딸기",
+   "color": "#F3A9B9"
+  },
+  {
+   "id": "blueberry",
+   "name": "블루베리",
+   "color": "#A9AEE6"
+  },
+  {
+   "id": "matcha",
+   "name": "말차",
+   "color": "#B2D08E"
+  },
+  {
+   "id": "oreo",
+   "name": "오레오",
+   "color": "#4A3C35",
+   "speck": "#FFFFFF"
+  },
+  {
+   "id": "redvelvet",
+   "name": "레드벨벳",
+   "color": "#B83A4B"
+  },
+  {
+   "id": "rainbow",
+   "name": "무지개",
+   "rainbow": true,
+   "color": "#F7C6D9"
+  }
+ ],
+ "creams": [
+  {
+   "id": "none",
+   "name": "크림 없음"
+  },
+  {
+   "id": "white",
+   "name": "기본 생크림",
+   "color": "#FFFDF8"
+  },
+  {
+   "id": "strawberry",
+   "name": "딸기 크림",
+   "color": "#FFC9D6"
+  },
+  {
+   "id": "choco",
+   "name": "초콜릿 크림",
+   "color": "#8B5E48"
+  },
+  {
+   "id": "blueberry",
+   "name": "블루베리 크림",
+   "color": "#B9B6EC"
+  },
+  {
+   "id": "matcha",
+   "name": "말차 크림",
+   "color": "#C5DFA0"
+  },
+  {
+   "id": "vanilla",
+   "name": "바닐라 크림",
+   "color": "#FFF1C9"
+  },
+  {
+   "id": "sky",
+   "name": "하늘색 크림",
+   "color": "#BBDDF5"
+  },
+  {
+   "id": "pink",
+   "name": "분홍색 크림",
+   "color": "#F5C5D2"
+  },
+  {
+   "id": "purple",
+   "name": "보라색 크림",
+   "color": "#D8C5F3"
+  },
+  {
+   "id": "mint",
+   "name": "민트색 크림",
+   "color": "#BDEBDD"
+  },
+  {
+   "id": "yellow",
+   "name": "노란색 크림",
+   "color": "#FFE58A"
+  },
+  {
+   "id": "rainbow",
+   "name": "무지개 크림",
+   "rainbow": true,
+   "color": "#F7D6E6"
+  }
+ ],
+ "drips": [
+  {
+   "id": "none",
+   "name": "없음"
+  },
+  {
+   "id": "choco",
+   "name": "초콜릿 드립",
+   "color": "#5A3320"
+  },
+  {
+   "id": "berry",
+   "name": "딸기 시럽 드립",
+   "color": "#E8405E"
+  }
+ ],
+ "piping": [
+  {
+   "id": "basic",
+   "name": "기본 생크림"
+  },
+  {
+   "id": "star",
+   "name": "별 모양"
+  },
+  {
+   "id": "wave",
+   "name": "물결 모양"
+  },
+  {
+   "id": "rose",
+   "name": "장미 모양"
+  },
+  {
+   "id": "heart",
+   "name": "하트 모양"
+  },
+  {
+   "id": "ribbon",
+   "name": "리본 모양"
+  },
+  {
+   "id": "round",
+   "name": "동그란 크림"
+  },
+  {
+   "id": "lace",
+   "name": "레이스 모양"
+  }
+ ],
+ "palette": [
+  "#FFFDF8",
+  "#BBDDF5",
+  "#F5C5D2",
+  "#D8C5F3",
+  "#BDEBDD",
+  "#FFE58A",
+  "#FFC9D6",
+  "#8B5E48",
+  "#E8405E",
+  "#7AB4E4",
+  "#725C4D",
+  "#C5DFA0"
+ ],
+ "candles": [
+  {
+   "id": "basic",
+   "name": "기본 생일 초"
+  },
+  {
+   "id": "heart",
+   "name": "하트 초"
+  },
+  {
+   "id": "star",
+   "name": "별 초"
+  },
+  {
+   "id": "ribbon",
+   "name": "리본 초"
+  },
+  {
+   "id": "sky",
+   "name": "하늘색 초"
+  },
+  {
+   "id": "rainbow",
+   "name": "무지개 초"
+  },
+  {
+   "id": "jjuzebi",
+   "name": "쮸제비 모양 초"
+  },
+  {
+   "id": "1212",
+   "name": "1212 전용 초"
+  },
+  {
+   "id": "n0",
+   "name": "숫자 0",
+   "digit": "0"
+  },
+  {
+   "id": "n1",
+   "name": "숫자 1",
+   "digit": "1"
+  },
+  {
+   "id": "n2",
+   "name": "숫자 2",
+   "digit": "2"
+  },
+  {
+   "id": "n3",
+   "name": "숫자 3",
+   "digit": "3"
+  },
+  {
+   "id": "n4",
+   "name": "숫자 4",
+   "digit": "4"
+  },
+  {
+   "id": "n5",
+   "name": "숫자 5",
+   "digit": "5"
+  },
+  {
+   "id": "n6",
+   "name": "숫자 6",
+   "digit": "6"
+  },
+  {
+   "id": "n7",
+   "name": "숫자 7",
+   "digit": "7"
+  },
+  {
+   "id": "n8",
+   "name": "숫자 8",
+   "digit": "8"
+  },
+  {
+   "id": "n9",
+   "name": "숫자 9",
+   "digit": "9"
+  }
+ ],
+ "fonts": [
+  {
+   "id": "Jua",
+   "name": "통통체"
+  },
+  {
+   "id": "Gaegu",
+   "name": "손글씨체"
+  },
+  {
+   "id": "Yeon Sung",
+   "name": "동글체"
+  },
+  {
+   "id": "Do Hyeon",
+   "name": "굵은체"
+  },
+  {
+   "id": "Hi Melody",
+   "name": "일기체"
+  }
+ ],
+ "letterPresets": [
+  "HAPPY JJUZEBI DAY",
+  "쮸제비 생일 축하해",
+  "HAPPY BIRTHDAY",
+  "12.12",
+  "사랑해 쮸제비"
+ ]
+}

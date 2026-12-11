@@ -1,0 +1,28 @@
+{
+ "frames": [
+  {
+   "id": "sky",
+   "name": "기본 하늘색"
+  },
+  {
+   "id": "polaroid",
+   "name": "폴라로이드"
+  },
+  {
+   "id": "check",
+   "name": "체크무늬"
+  },
+  {
+   "id": "ribbon",
+   "name": "리본"
+  },
+  {
+   "id": "party",
+   "name": "생일파티"
+  },
+  {
+   "id": "retro",
+   "name": "레트로 게임 화면"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "_help": "새 테마는 항목을 하나 추가하면 됩니다. pattern: dots, snow, stars, hearts, clouds, birthday, none",
+ "themes": [
+  {
+   "id": "sky",
+   "name": "기본 하늘색 베이커리",
+   "wall": "#FFF5E5",
+   "wall2": "#FBEBD2",
+   "awning1": "#BBDDF5",
+   "awning2": "#FFFFFF",
+   "cloth1": "#BBDDF5",
+   "cloth2": "#E5F3FC",
+   "shelf": "#E8C9A0",
+   "pattern": "dots",
+   "accent": "#BBDDF5"
+  },
+  {
+   "id": "strawberry",
+   "name": "딸기 베이커리",
+   "wall": "#FFF0F3",
+   "wall2": "#FCDDE4",
+   "awning1": "#F5A3B7",
+   "awning2": "#FFFFFF",
+   "cloth1": "#F5C5D2",
+   "cloth2": "#FFF0F3",
+   "shelf": "#E8C2A6",
+   "pattern": "hearts",
+   "accent": "#F5C5D2"
+  },
+  {
+   "id": "choco",
+   "name": "초콜릿 베이커리",
+   "wall": "#F6E7D6",
+   "wall2": "#ECD6BE",
+   "awning1": "#8B6450",
+   "awning2": "#FFF5E5",
+   "cloth1": "#B88E74",
+   "cloth2": "#F2E0CC",
+   "shelf": "#A9805F",
+   "pattern": "dots",
+   "accent": "#C9A38A"
+  },
+  {
+   "id": "xmas",
+   "name": "크리스마스 에디션",
+   "wall": "#F2F8F1",
+   "wall2": "#E1EEDF",
+   "awning1": "#E36A6A",
+   "awning2": "#FFFFFF",
+   "cloth1": "#9CCB9A",
+   "cloth2": "#EEF7ED",
+   "shelf": "#D8B48E",
+   "pattern": "snow",
+   "accent": "#E36A6A"
+  },
+  {
+   "id": "seollal",
+   "name": "설날 에디션",
+   "wall": "#FFF6E8",
+   "wall2": "#FBE6C8",
+   "awning1": "#E8746A",
+   "awning2": "#FFE7A8",
+   "cloth1": "#F2C46B",
+   "cloth2": "#FFF3D6",
+   "shelf": "#D6A877",
+   "pattern": "clouds",
+   "accent": "#E8746A"
+  },
+  {
+   "id": "space",
+   "name": "우주 에디션",
+   "wall": "#2E2F63",
+   "wall2": "#3B3C7A",
+   "awning1": "#9C8FE6",
+   "awning2": "#D8D5F3",
+   "cloth1": "#7A73C9",
+   "cloth2": "#B7B1EE",
+   "shelf": "#8E86D6",
+   "pattern": "stars",
+   "accent": "#D8D5F3"
+  },
+  {
+   "id": "birthday",
+   "name": "쮸제비 생일 한정 에디션",
+   "wall": "#EEF0FD",
+   "wall2": "#DFE2FA",
+   "awning1": "#BBDDF5",
+   "awning2": "#D8D5F3",
+   "cloth1": "#D8D5F3",
+   "cloth2": "#F5F3FF",
+   "shelf": "#E2C7A8",
+   "pattern": "birthday",
+   "accent": "#D8D5F3"
+  }
+ ]
+}

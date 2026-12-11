@@ -1,0 +1,110 @@
+{
+ "_help": "이미지를 교체하려면 assets/characters 안의 같은 이름 파일을 바꾸거나 src 경로를 수정하세요. accessories는 idle(기본) 표정 위에 덧씌우는 소품이며 left/top/width는 idle 이미지 크기에 대한 %입니다.",
+ "name": "쮸제비",
+ "expressions": {
+  "idle": {
+   "src": "assets/characters/idle.png",
+   "blink": "assets/characters/idle_blink.png"
+  },
+  "happy": {
+   "src": "assets/characters/happy.png"
+  },
+  "surprised": {
+   "src": "assets/characters/surprised.png"
+  },
+  "disappointed": {
+   "src": "assets/characters/disappointed.png"
+  },
+  "eating": {
+   "src": "assets/characters/eating.png"
+  },
+  "sleeping": {
+   "src": "assets/characters/sleeping.png"
+  },
+  "wave": {
+   "src": "assets/characters/wave.png"
+  },
+  "party": {
+   "src": "assets/characters/party.png"
+  },
+  "chef_whisk": {
+   "src": "assets/characters/chef_whisk.png"
+  },
+  "chef_mix": {
+   "src": "assets/characters/chef_mix.png"
+  },
+  "chef_cake": {
+   "src": "assets/characters/chef_cake.png"
+  },
+  "cake_stand": {
+   "src": "assets/characters/cake_stand.png"
+  }
+ },
+ "lines": {
+  "touch": [
+   "…왜 불렀어?",
+   "케이크 언제 나와?",
+   "오늘은 특별히 기다려 줄게.",
+   "내 생일 알지? 12월 12일.",
+   "쿡 찌르지 마…",
+   "흠, 딸기는 많을수록 좋아.",
+   "하늘색 크림이면 더 좋고.",
+   "빨리 만들어 줘."
+  ],
+  "touch10": [
+   "…너 나 좋아하는구나?",
+   "그만 찔러! …사실 싫진 않아.",
+   "10번이나? 케이크 두 개 만들어 줘."
+  ],
+  "sleep": [
+   "쿨… 쿨…"
+  ],
+  "wake": [
+   "…안 잤어.",
+   "케이크 냄새에 깼어."
+  ],
+  "many": [
+   "토핑이 좀 많은 것 같은데…",
+   "이거 먹을 수 있는 거 맞지?"
+  ],
+  "n1212": [
+   "1212! 내 생일이잖아!"
+  ],
+  "faceDeco": [
+   "…이건 나잖아?!"
+  ],
+  "place": [
+   "오…",
+   "그거 좋다.",
+   "흠흠.",
+   "거기 말고… 아니 거기도 괜찮아."
+  ]
+ },
+ "accessories": {
+  "hat": {
+   "name": "요리사 모자",
+   "src": "assets/ui/chef_hat.svg",
+   "left": 27,
+   "top": -14,
+   "width": 40,
+   "default": true
+  },
+  "apron": {
+   "name": "하늘색 앞치마",
+   "src": "assets/ui/apron.svg",
+   "left": 32.8,
+   "top": 59.6,
+   "width": 37.7,
+   "default": false
+  },
+  "bow": {
+   "name": "귀 리본",
+   "src": "assets/decorations/ribbon.svg",
+   "left": 69,
+   "top": 1,
+   "width": 20,
+   "rot": 18,
+   "default": false
+  }
+ }
+}

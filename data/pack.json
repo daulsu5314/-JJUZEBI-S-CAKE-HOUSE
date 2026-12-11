@@ -1,0 +1,58 @@
+{
+ "boxes": [
+  "#F5C5D2",
+  "#BBDDF5",
+  "#D8D5F3",
+  "#FFF5E5",
+  "#BDEBDD",
+  "#FFE58A"
+ ],
+ "ribbons": [
+  {
+   "id": "blue",
+   "name": "하늘 리본",
+   "color": "#7AB4E4"
+  },
+  {
+   "id": "pink",
+   "name": "분홍 리본",
+   "color": "#F28DAA"
+  },
+  {
+   "id": "gold",
+   "name": "금빛 리본",
+   "color": "#E8B84A"
+  },
+  {
+   "id": "lace",
+   "name": "레이스 리본",
+   "color": "#FFFFFF"
+  }
+ ],
+ "stickers": [
+  {
+   "id": "none",
+   "name": "없음"
+  },
+  {
+   "id": "heart",
+   "name": "하트",
+   "src": "assets/decorations/heart.svg"
+  },
+  {
+   "id": "star",
+   "name": "별",
+   "src": "assets/decorations/star.svg"
+  },
+  {
+   "id": "cookie",
+   "name": "쮸제비",
+   "src": "assets/decorations/jjuzebi_cookie.png"
+  },
+  {
+   "id": "flower",
+   "name": "꽃",
+   "src": "assets/decorations/flower.svg"
+  }
+ ]
+}

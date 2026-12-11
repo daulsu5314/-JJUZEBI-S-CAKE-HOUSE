@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>쮸제비의 케이크 하우스</title>
+<meta name="claude:search" content="쮸제비의 케이크 하우스는 쮸제비의 12월 12일 생일을 기념하는 팬메이드 케이크 만들기·꾸미기 웹게임입니다. 반죽을 섞고 오븐에 구운 뒤 시트, 크림, 짤주머니, 토핑, 레터링, 생일 초로 케이크를 꾸미고 쮸제비에게 평가를 받아 생일파티를 엽니다. 하늘색 어닝과 체크무늬 테이블보가 있는 2000년대 플래시게임 감성의 베이커리 화면입니다.">
+<meta name="theme-color" content="#BBDDF5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Gaegu:wght@700&family=Yeon+Sung&family=Do+Hyeon&family=Hi+Melody&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="viewport">
+<div id="stage">
+
+  <!-- 공통: 사운드 버튼 -->
+  <div id="sndbar">
+    <button id="btnHome" class="ico" type="button" aria-label="처음으로" hidden><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 10v9.5h4.5v-5h3v5H18V10" fill="currentColor"/></svg></button>
+    <button id="btnBgm" class="ico" type="button" aria-label="배경음악 켜기/끄기"><svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="18" r="3" fill="currentColor"/><circle cx="17" cy="16" r="3" fill="currentColor"/></svg><i class="x"></i></button>
+    <button id="btnSfx" class="ico" type="button" aria-label="효과음 켜기/끄기"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8c1.5 1 2 2.5 2 4s-.5 3-2 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><i class="x"></i></button>
+  </div>
+
+  <!-- 메인 화면 -->
+  <section id="title" class="screen themed active">
+    <div class="t-open"><span>OPEN</span></div>
+    <div class="t-logo">
+      <img class="hat" src="assets/ui/chef_hat.svg" alt="">
+      <div class="l1">쮸제비의</div>
+      <div class="l2">케이크 하우스</div>
+      <div class="banner"><span>쮸제비의 생일 케이크를 만들어 주세요!</span></div>
+      <div class="en">JJUZEBI'S CAKE HOUSE</div>
+    </div>
+    <div class="t-board"><b>12.12</b><span>HAPPY<br>BIRTHDAY</span><i></i></div>
+    <div class="t-scene"><div id="titleChar" class="charhost"></div><canvas id="titleCake" width="420" height="392"></canvas></div>
+    <div class="t-menu">
+      <button class="btn big" id="mStart" type="button">게임 시작 <i class="tri"></i></button>
+      <button class="btn" id="mResume" type="button" hidden>이어서 만들기</button>
+      <button class="btn" id="mGallery" type="button">케이크 도감</button>
+      <button class="btn" id="mTitles" type="button">칭호 &amp; 미션</button>
+      <button class="btn" id="mHow" type="button">게임 방법</button>
+      <button class="btn" id="mSet" type="button">설정</button>
+    </div>
+  </section>
+
+  <!-- 모드 선택 -->
+  <section id="mode" class="screen themed">
+    <div class="pill-title"><span class="num">?</span>어떻게 만들까요?</div>
+    <div class="mode-cards">
+      <div class="mcard" id="cardFree">
+        <img src="assets/characters/chef_whisk.png" alt="">
+        <h3>자유 꾸미기</h3>
+        <p>시간제한 없이, 모든 재료로<br>내 마음대로 꾸며요.</p>
+        <label class="check"><input type="checkbox" id="freeBake"> 반죽부터 만들기</label>
+        <button class="btn" id="goFree" type="button">꾸미러 가기 <i class="tri"></i></button>
+      </div>
+      <div class="mcard" id="cardOrder">
+        <img src="assets/characters/chef_cake.png" alt="">
+        <h3>쮸제비의 주문</h3>
+        <p>쮸제비가 원하는 케이크를<br>주문서대로 만들어요.</p>
+        <button class="btn" id="goOrder" type="button">주문 받기 <i class="tri"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 주문서 -->
+  <section id="orderScr" class="screen themed">
+    <div class="pill-title"><span class="num">!</span>쮸제비의 주문서</div>
+    <div class="order-wrap">
+      <div id="orderChar" class="charhost"></div>
+      <div class="slip"><div class="slip-h">ORDER</div><p id="orderText"></p><ul id="orderList"></ul><div class="slip-f">— 쮸제비</div></div>
+    </div>
+    <div class="row center gap">
+      <button class="btn ghost" id="orderAgain" type="button">다른 주문</button>
+      <button class="btn" id="orderGo" type="button">반죽 만들러 가기 <i class="tri"></i></button>
+    </div>
+  </section>
+
+  <!-- STEP 1 반죽 -->
+  <section id="batter" class="screen themed">
+    <div class="pill-title"><span class="num">1</span>반죽을 만들어요!</div>
+    <div class="kitchen">
+      <div class="shelf" id="ingr"></div>
+      <div class="bowlbox"><canvas id="bowlCv" width="520" height="420"></canvas><div class="bowl-tip" id="bowlTip">재료를 눌러서 볼에 넣어요</div></div>
+      <div class="recipe">
+        <h4>레시피</h4>
+        <ul id="recipeList"></ul>
+        <div class="gauge"><i id="mixBar"></i></div>
+        <div class="gauge-l" id="mixLabel">섞기 0%</div>
+        <button class="btn small ghost" id="batterReset" type="button">다시 담기</button>
+        <button class="btn" id="batterNext" type="button" disabled>오븐으로 <i class="tri"></i></button>
+      </div>
+    </div>
+    <div id="batterChar" class="charhost corner"></div>
+  </section>
+
+  <!-- STEP 2 굽기 -->
+  <section id="oven" class="screen themed">
+    <div class="pill-title"><span class="num">2</span>케이크를 구워요!</div>
+    <div class="ovenroom">
+      <div class="ovenbox">
+        <div class="oven-top"><span class="lamp" id="ovenLamp"></span><span class="oven-name">JJUZEBI OVEN</span><span class="temp-show" id="tempShow">170℃</span></div>
+        <div class="oven-body">
+          <div class="oven-inside"><div class="rack"></div><div class="pan" id="ovenPan"><div class="batter" id="ovenBatter"></div></div><div class="glow" id="ovenGlow"></div></div>
+          <button class="oven-door" id="ovenDoor" type="button" aria-label="오븐 문"><span class="handle"></span><span class="window"></span></button>
+        </div>
+      </div>
+      <div class="oven-ctrl">
+        <div class="counter-pan" id="counterPan" role="button" tabindex="0" aria-label="반죽 팬"><div class="batter"></div></div>
+        <div class="ctrl-card">
+          <div class="ctrl-step" id="ovenMsg">오븐 문을 열어 주세요</div>
+          <div class="row center gap" id="tempBtns"></div>
+          <div class="gauge big"><i id="bakeBar"></i></div>
+          <button class="btn" id="bakeStart" type="button" disabled>굽기 시작</button>
+          <button class="btn" id="ovenNext" type="button" hidden>꾸미러 가기 <i class="tri"></i></button>
+        </div>
+      </div>
+    </div>
+    <div id="ovenChar" class="charhost corner"></div>
+  </section>
+
+  <!-- STEP 3~8 꾸미기 작업대 -->
+  <section id="work" class="screen themed">
+    <header class="wtop">
+      <div class="mini-logo">쮸제비의 <b>케이크 하우스</b></div>
+      <div class="wstep-pill"><span id="wstep">케이크 시트를 골라요!</span></div>
+      <div class="wdots" id="wdots"></div>
+    </header>
+    <nav class="wcats">
+      <button type="button" data-cat="sheet"><img src="assets/ui/sheet.svg" alt=""><span>시트</span></button>
+      <button type="button" data-cat="cream"><img src="assets/ui/cream.svg" alt=""><span>크림</span></button>
+      <button type="button" data-cat="piping"><img src="assets/ui/piping.svg" alt=""><span>짤주머니</span></button>
+      <button type="button" data-cat="topping"><img src="assets/toppings/strawberry.svg" alt=""><span>토핑</span></button>
+      <button type="button" data-cat="deco"><img src="assets/decorations/ribbon.svg" alt=""><span>장식</span></button>
+      <button type="button" data-cat="candle"><img src="assets/ui/candle.svg" alt=""><span>초</span></button>
+      <button type="button" data-cat="letter"><img src="assets/ui/letter.svg" alt=""><span>레터링</span></button>
+      <button type="button" data-cat="theme"><img src="assets/ui/theme.svg" alt=""><span>테마</span></button>
+    </nav>
+    <div class="wcanvas">
+      <canvas id="cv"></canvas>
+      <div id="seltools">
+        <button type="button" data-t="big">크게</button><button type="button" data-t="small">작게</button>
+        <button type="button" data-t="rl">↺</button><button type="button" data-t="rr">↻</button>
+        <button type="button" data-t="flip">반전</button><button type="button" data-t="dup">복제</button>
+        <button type="button" data-t="front">앞으로</button><button type="button" data-t="back">뒤로</button>
+        <button type="button" data-t="lit" id="stLit">불 켜기</button><button type="button" data-t="edit" id="stEdit">수정</button>
+        <button type="button" data-t="del" class="del">삭제</button>
+      </div>
+      <div id="orderNote" class="ordernote"></div>
+      <div id="workChar" class="charhost mini"></div>
+    </div>
+    <aside class="wpanel"><div id="pbody" class="pbody"></div></aside>
+    <footer class="wbottom">
+      <button class="btn small ghost" id="bUndo" type="button">되돌리기</button>
+      <button class="btn small ghost" id="bRedo" type="button">다시하기</button>
+      <button class="btn small ghost" id="bDel" type="button">선택 삭제</button>
+      <button class="btn small ghost" id="bReset" type="button">초기화</button>
+      <button class="btn done" id="bDone" type="button">완성하기 <i class="chk"></i></button>
+    </footer>
+  </section>
+
+  <!-- STEP 9 포장 -->
+  <section id="pack" class="screen themed">
+    <div class="pill-title"><span class="num">9</span>케이크를 포장해요!</div>
+    <div class="packwrap">
+      <div class="packview"><canvas id="packCv" width="640" height="600"></canvas><div class="card-preview" id="cardPreview"></div></div>
+      <div class="packopts" id="packOpts"></div>
+    </div>
+    <div class="row center gap">
+      <button class="btn ghost" id="packSkip" type="button">포장 건너뛰기</button>
+      <button class="btn" id="packDone" type="button">선물하기 <i class="tri"></i></button>
+    </div>
+  </section>
+
+  <!-- 평가 -->
+  <section id="eval" class="screen themed">
+    <div class="ribbon-title"><span>케이크 완성!</span></div>
+    <div class="evalwrap">
+      <div class="evalleft"><div id="evalChar" class="charhost"></div></div>
+      <div class="evalcake"><div class="burst"></div><canvas id="evalCv" width="600" height="560"></canvas><div class="stamp" id="stamp"></div></div>
+      <div class="scorebox" id="scoreBox"></div>
+    </div>
+    <div class="row center gap evalbtns">
+      <button class="btn ghost" id="evalBack" type="button">다시 꾸미기</button>
+      <button class="btn" id="evalParty" type="button">생일파티 시작 <i class="tri"></i></button>
+    </div>
+  </section>
+
+  <!-- 생일파티 -->
+  <section id="party" class="screen">
+    <canvas id="partyCv" width="1024" height="768"></canvas>
+    <div class="party-top" id="partyTop"><div class="ph1">HAPPY JJUZEBI DAY!</div><div class="ph2">2026.12.12</div></div>
+    <div id="partyChar" class="charhost"></div>
+    <div class="party-msg" id="partyMsg">촛불을 눌러서 꺼 주세요!</div>
+    <div class="party-thanks" id="partyThanks">쮸제비의 생일을 함께 축하해 줘서 고마워!</div>
+    <div class="row center gap partybtns" id="partyBtns">
+      <button class="btn" id="partyPhoto" type="button">기념사진 찍기 <i class="tri"></i></button>
+    </div>
+  </section>
+
+  <!-- 기념사진 -->
+  <section id="photo" class="screen themed">
+    <div class="pill-title"><span class="num">★</span>기념사진</div>
+    <div class="photowrap">
+      <div class="photoview"><img id="photoImg" alt="완성한 케이크와 쮸제비의 기념사진"></div>
+      <div class="photoopts">
+        <div class="pst">사진 프레임</div>
+        <div class="row wrap" id="frameBtns"></div>
+        <div class="pst">만든 사람</div>
+        <input id="nickIn" type="text" maxlength="14" placeholder="닉네임">
+        <button class="btn" id="photoSave" type="button">이미지 저장</button>
+        <button class="btn ghost" id="photoShare" type="button">공유하기</button>
+        <div class="row gap">
+          <button class="btn small ghost" id="photoAgain" type="button">다시 만들기</button>
+          <button class="btn small ghost" id="photoHome" type="button">처음으로</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 모달 -->
+  <div id="modal" class="modal" hidden>
+    <div class="mbox"><div class="mtitle" id="mTitle"></div><div class="mbody" id="mBody"></div><div class="mbtns" id="mBtns"></div></div>
+  </div>
+  <div id="unlock" class="unlock"><div class="u1">칭호 획득!</div><div class="u2" id="unlockName"></div></div>
+  <div id="toast" class="toast" role="status"></div>
+  <div id="loading" class="loading"><div class="lt">쮸제비의 케이크 하우스</div><div class="gauge"><i id="loadBar"></i></div><div class="ls" id="loadTxt">재료를 준비하는 중…</div></div>
+</div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

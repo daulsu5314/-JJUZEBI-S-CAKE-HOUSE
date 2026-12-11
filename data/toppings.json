@@ -1,0 +1,300 @@
+{
+ "_help": "새 토핑: 이미지 파일을 assets 폴더에 넣고 원하는 카테고리 items에 {id,name,src,size} 한 줄을 추가하면 게임에 자동으로 나타납니다. panel은 topping(토핑 메뉴) 또는 deco(장식 메뉴).",
+ "categories": [
+  {
+   "id": "fruit",
+   "name": "과일",
+   "panel": "topping",
+   "items": [
+    {
+     "id": "strawberry",
+     "name": "딸기",
+     "src": "assets/toppings/strawberry.svg",
+     "size": 58,
+     "tags": [
+      "fruit",
+      "strawberry"
+     ]
+    },
+    {
+     "id": "blueberry",
+     "name": "블루베리",
+     "src": "assets/toppings/blueberry.svg",
+     "size": 36,
+     "tags": [
+      "fruit"
+     ]
+    },
+    {
+     "id": "cherry",
+     "name": "체리",
+     "src": "assets/toppings/cherry.svg",
+     "size": 56,
+     "tags": [
+      "fruit"
+     ]
+    },
+    {
+     "id": "grape",
+     "name": "포도",
+     "src": "assets/toppings/grape.svg",
+     "size": 62,
+     "tags": [
+      "fruit"
+     ]
+    },
+    {
+     "id": "peach",
+     "name": "복숭아",
+     "src": "assets/toppings/peach.svg",
+     "size": 58,
+     "tags": [
+      "fruit"
+     ]
+    },
+    {
+     "id": "kiwi",
+     "name": "키위",
+     "src": "assets/toppings/kiwi.svg",
+     "size": 54,
+     "tags": [
+      "fruit"
+     ]
+    },
+    {
+     "id": "banana",
+     "name": "바나나",
+     "src": "assets/toppings/banana.svg",
+     "size": 48,
+     "tags": [
+      "fruit"
+     ]
+    },
+    {
+     "id": "lemon",
+     "name": "레몬",
+     "src": "assets/toppings/lemon.svg",
+     "size": 52,
+     "tags": [
+      "fruit"
+     ]
+    },
+    {
+     "id": "orange",
+     "name": "오렌지",
+     "src": "assets/toppings/orange.svg",
+     "size": 54,
+     "tags": [
+      "fruit"
+     ]
+    },
+    {
+     "id": "raspberry",
+     "name": "라즈베리",
+     "src": "assets/toppings/raspberry.svg",
+     "size": 44,
+     "tags": [
+      "fruit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dessert",
+   "name": "디저트",
+   "panel": "topping",
+   "items": [
+    {
+     "id": "chocolate",
+     "name": "초콜릿",
+     "src": "assets/toppings/chocolate.svg",
+     "size": 60,
+     "tags": [
+      "choco"
+     ]
+    },
+    {
+     "id": "chocoball",
+     "name": "초코볼",
+     "src": "assets/toppings/chocoball.svg",
+     "size": 36,
+     "tags": [
+      "choco"
+     ]
+    },
+    {
+     "id": "macaron",
+     "name": "마카롱",
+     "src": "assets/toppings/macaron.svg",
+     "size": 58
+    },
+    {
+     "id": "cookie",
+     "name": "쿠키",
+     "src": "assets/toppings/cookie.svg",
+     "size": 56
+    },
+    {
+     "id": "oreo",
+     "name": "오레오",
+     "src": "assets/toppings/oreo.svg",
+     "size": 52,
+     "tags": [
+      "choco"
+     ]
+    },
+    {
+     "id": "wafer",
+     "name": "웨하스",
+     "src": "assets/toppings/wafer.svg",
+     "size": 64
+    },
+    {
+     "id": "pretzel",
+     "name": "프레첼",
+     "src": "assets/toppings/pretzel.svg",
+     "size": 58
+    },
+    {
+     "id": "marshmallow",
+     "name": "마시멜로",
+     "src": "assets/toppings/marshmallow.svg",
+     "size": 44
+    },
+    {
+     "id": "jelly",
+     "name": "젤리",
+     "src": "assets/toppings/jelly.svg",
+     "size": 42
+    },
+    {
+     "id": "candy",
+     "name": "사탕",
+     "src": "assets/toppings/candy.svg",
+     "size": 56
+    }
+   ]
+  },
+  {
+   "id": "deco",
+   "name": "장식",
+   "panel": "deco",
+   "items": [
+    {
+     "id": "ribbon",
+     "name": "리본",
+     "src": "assets/decorations/ribbon.svg",
+     "size": 70,
+     "tags": [
+      "ribbon",
+      "blue"
+     ]
+    },
+    {
+     "id": "heart",
+     "name": "하트",
+     "src": "assets/decorations/heart.svg",
+     "size": 48
+    },
+    {
+     "id": "star",
+     "name": "별",
+     "src": "assets/decorations/star.svg",
+     "size": 50,
+     "tags": [
+      "star"
+     ]
+    },
+    {
+     "id": "flower",
+     "name": "꽃",
+     "src": "assets/decorations/flower.svg",
+     "size": 52
+    },
+    {
+     "id": "pearl",
+     "name": "진주",
+     "src": "assets/decorations/pearl.svg",
+     "size": 22
+    },
+    {
+     "id": "sprinkles",
+     "name": "스프링클",
+     "src": "assets/decorations/sprinkles.svg",
+     "size": 60
+    },
+    {
+     "id": "butterfly",
+     "name": "나비",
+     "src": "assets/decorations/butterfly.svg",
+     "size": 56
+    },
+    {
+     "id": "cloud",
+     "name": "구름",
+     "src": "assets/decorations/cloud.svg",
+     "size": 64
+    },
+    {
+     "id": "snowflake",
+     "name": "눈송이",
+     "src": "assets/decorations/snowflake.svg",
+     "size": 50
+    },
+    {
+     "id": "crown",
+     "name": "왕관",
+     "src": "assets/decorations/crown.svg",
+     "size": 62
+    },
+    {
+     "id": "lace",
+     "name": "레이스",
+     "src": "assets/decorations/lace.svg",
+     "size": 90
+    },
+    {
+     "id": "check",
+     "name": "체크무늬 장식",
+     "src": "assets/decorations/check.svg",
+     "size": 62
+    }
+   ]
+  },
+  {
+   "id": "character",
+   "name": "캐릭터",
+   "panel": "deco",
+   "items": [
+    {
+     "id": "jjuzebi_cookie",
+     "name": "쮸제비 얼굴 쿠키",
+     "src": "assets/decorations/jjuzebi_cookie.png",
+     "size": 76,
+     "tags": [
+      "jjuzebi"
+     ]
+    },
+    {
+     "id": "jjuzebi_figure",
+     "name": "쮸제비 전신 피규어",
+     "src": "assets/decorations/jjuzebi_figure.png",
+     "size": 96,
+     "tags": [
+      "jjuzebi"
+     ]
+    },
+    {
+     "id": "jjuzebi_choco",
+     "name": "쮸제비 초콜릿",
+     "src": "assets/decorations/jjuzebi_choco.png",
+     "size": 72,
+     "tags": [
+      "jjuzebi",
+      "choco"
+     ]
+    }
+   ]
+  }
+ ]
+}

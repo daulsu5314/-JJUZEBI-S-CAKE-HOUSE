@@ -1,0 +1,12 @@
+{
+ "_help": "직접 준비한 음원(mp3/wav)을 assets/sounds에 넣고 경로를 적으면 그 파일을 재생합니다. null이면 게임에 내장된 8비트 신시사이저 소리를 씁니다.",
+ "bgm": null,
+ "click": null,
+ "pick": null,
+ "place": null,
+ "ding": null,
+ "result": null,
+ "mission": null,
+ "blow": null,
+ "pop": null
+}
