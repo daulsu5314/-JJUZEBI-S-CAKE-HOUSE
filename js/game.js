@@ -502,7 +502,7 @@ function groupParty() {
   const E = D.character.expressions, figs = ['wave', 'happy', 'eating', 'surprised'].map(k => E[k] && E[k].src).filter(Boolean);
   const host = $('#party'); const [w, hh] = stageSize(), pt = w < hh;
   figs.forEach((src, i) => {
-    const im = h('img', { class: 'gfig fx', src, alt: '', style: `width:${pt ? 96 : 120}px;${pt ? 'left' : 'right'}:${(pt ? 230 : 30) + (pt ? i % 2 : i) * (pt ? 150 : 128)}px;bottom:${pt ? 112 : 104}px;z-index:5` });
+    const im = h('img', { class: 'gfig fx', src, alt: '', style: `width:${pt ? 80 : 120}px;${pt ? 'left' : 'right'}:${pt ? 200 + i * 84 : 30 + i * 128}px;bottom:${pt ? 112 : 104}px;z-index:5` });
     host.append(im);
     im.animate([{ transform: 'translateY(0)' }, { transform: 'translateY(-22px)' }, { transform: 'translateY(0)' }], { duration: 600, delay: i * 90, iterations: Infinity });
   });
