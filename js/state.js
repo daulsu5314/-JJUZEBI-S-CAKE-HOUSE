@@ -17,7 +17,7 @@ export const G = {
 
 export function newCake() {
   return {
-    cake: { shape: 'round', tiers: 1, size: 'm', flavor: 'vanilla', creamTop: 'white', creamSide: 'white', twoTone: false, drip: 'none', border: true, bottomBorder: false },
+    cake: { shape: 'round', tiers: 1, size: 'm', flavor: 'vanilla', creamTop: 'white', creamSide: 'white', twoTone: false, drip: 'none', border: false, bottomBorder: false },
     objects: [],
     strokes: []
   };

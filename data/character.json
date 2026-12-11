@@ -91,10 +91,10 @@
   },
   "apron": {
    "name": "하늘색 앞치마",
-   "src": "assets/ui/apron.svg",
-   "left": 32.8,
-   "top": 59.6,
-   "width": 37.7,
+   "src": "assets/ui/apron.png",
+   "left": 0,
+   "top": 0,
+   "width": 100,
    "default": false
   },
   "bow": {

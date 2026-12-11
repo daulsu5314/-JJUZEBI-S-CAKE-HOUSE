@@ -286,8 +286,8 @@ export function renderPanel() {
       section('내 마음대로 색', h('label', { class: 'row' }, picker, h('span', { class: 'hint' }, '색을 고르면 바로 발라져요'))),
       section('크림 장식', h('div', { class: 'row wrap' },
         chip('투톤 크림', c.twoTone, () => setCake({ twoTone: !c.twoTone })),
-        chip('윗 테두리', c.border, () => setCake({ border: !c.border })),
-        chip('아래 테두리', c.bottomBorder, () => setCake({ bottomBorder: !c.bottomBorder })))),
+        chip('윗면 동글 테두리', c.border, () => setCake({ border: !c.border })),
+        chip('아래 동글 테두리', c.bottomBorder, () => setCake({ bottomBorder: !c.bottomBorder })))),
       section('드립', h('div', { class: 'row wrap' }, D.cake.drips.map(d => chip(d.name, (c.drip || 'none') === d.id, () => setCake({ drip: d.id })))))
     );
   }

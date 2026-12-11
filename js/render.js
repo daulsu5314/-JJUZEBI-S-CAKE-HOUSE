@@ -109,7 +109,7 @@ export function drawCake(ctx, cake, opts = {}) {
     ctx.beginPath(); ctx.ellipse(t.cx - t.R * 0.35, t.topY - t.R * K * 0.35, t.R * 0.28, t.R * K * 0.16, -0.15, 0, 7); ctx.fill(); ctx.restore();
     if (cake.drip && cake.drip !== 'none') drawDrip(ctx, t, polys, cake.drip);
     if (cake.border) drawBorder(ctx, t, polys, top ? (top.rainbow ? '#FFFDF8' : top.color) : '#FFFDF8', false);
-    if (cake.bottomBorder || (cake.border && g.tiers.length > 1)) drawBorder(ctx, t, polys, side ? (side.rainbow ? '#FFFDF8' : side.color) : '#FFFDF8', true);
+    if (cake.bottomBorder) drawBorder(ctx, t, polys, side ? (side.rainbow ? '#FFFDF8' : side.color) : '#FFFDF8', true);
   }
   return g;
 }

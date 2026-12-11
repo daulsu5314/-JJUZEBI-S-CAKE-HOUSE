@@ -78,7 +78,7 @@ function burst(host, x, y, n = 26) {
 // ---------- 메인 화면 ----------
 let titleRaf = 0, taps = [], titleSt = null;
 function titleCakeState() {
-  const st = newCake(); st.cake.creamTop = 'white'; st.cake.creamSide = 'white';
+  const st = newCake(); st.cake.creamTop = 'white'; st.cake.creamSide = 'white'; st.cake.border = true;
   const g = geom(st.cake), t = g.top;
   for (let i = 0; i < 7; i++) { const a = i / 7 * Math.PI * 2 + 0.3; st.objects.push({ id: i + 1, type: 'img', key: 'strawberry', x: t.cx + Math.cos(a) * t.R * 0.68, y: t.topY + Math.sin(a) * t.R * 0.42 * 0.68 - 10, s: 1, r: 0 }); }
   st.objects.sort((a, b) => a.y - b.y);
